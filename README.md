@@ -1,21 +1,21 @@
-# 💫 About Me:
-Motivated AI Engineering graduate with a strong foundation in Machine Learning, Computer vision,  <br>Agentic AI and RAG systems. Proficient in TensorFlow, LangChain and Docker/AWS, seeking an AI Engineer role where I can build AI-powered solutions. <br>
+# Mohamad Badrawy
 
+AI engineer in Cairo. I build agentic LLM systems: LangGraph agents, RAG pipelines, FastAPI services. I care most about the part where a demo has to survive contact with real data.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/1mohamed-badrawy/) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/https://x.com/Mo_Badrawy) 
+Fresh graduate in AI Engineering (Alamein International University, 2026), looking for a first AI engineering role in Cairo or remote from Egypt.
 
-# 💻 Tech Stack:
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mbadrawy1&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mbadrawy1&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mbadrawy1&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+## What I work with
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mbadrawy1&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Python · LangGraph · LangChain · FastAPI · FAISS / Chroma / pgvector · Groq, Gemini and OpenAI APIs · Docker · GitHub Actions · AWS · PostgreSQL · TensorFlow
 
----
-[![](https://komarev.com/ghpvc/?username=mbadrawy1&icon=0&color=0)](https://visitcount.itsvg.in)
+## Selected work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **[Agentic Chatbot on AWS](https://github.com/mbadrawy1/Agentic-Chatbot-using-LangGraph-deployed-on-AWS)**: LangGraph agent with PDF RAG, web search and human-in-the-loop tool approval. Docker image built in GitHub Actions, deployed to EC2.
+- **[TripMate](https://github.com/mbadrawy1/TripMate-MultiAgent-Travel-Planner)**: a four-agent travel planner with live flight lookup, hotel search and a day-by-day itinerary plus PDF export. LangGraph + FastAPI + PostgreSQL.
+- **[Diagnose Me](https://github.com/mbadrawy1/diagnose-me)**: malaria and ECG classifiers served by an ONNX FastAPI microservice on Hugging Face Spaces, behind a Next.js app.
+- **[DocMind AI](https://github.com/mbadrawy1/DOCMIND-AI)**: RAG over your own PDFs with Supabase vector search and page-level citations. Next.js and Gemini.
+- **[Disease Classification](https://github.com/mbadrawy1/Disease-Classification)**: CNN image classifier with a DVC pipeline and CI/CD to AWS and Azure.
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/1mohamed-badrawy) · [Email](mailto:badrawymohamad@gmail.com)
